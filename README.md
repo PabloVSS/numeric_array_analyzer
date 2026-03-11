@@ -19,7 +19,7 @@ O objetivo é demonstrar como os valores númericos de alto nível são represen
 ## A Estrtura do projeto ficou da Seguinte forma
 
 ```
-floating-point-memory-lab
+numeric_array_analyzer
 │
 ├── src
 │   ├── analyzer.c
